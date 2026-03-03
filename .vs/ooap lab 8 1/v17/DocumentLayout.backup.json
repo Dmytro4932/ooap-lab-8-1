@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|c:\\users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|c:\\users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|c:\\users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\employeecollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\employeecollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|c:\\users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|c:\\users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|c:\\users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3B7AA1E-9305-4BC9-92DC-A2B905D39942}|ooap lab 8 1\\ooap lab 8 1.csproj|solutionrelative:ooap lab 8 1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Employee.cs",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\Employee.cs",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Employee.cs",
+              "RelativeToolTip": "ooap lab 8 1\\Employee.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:59:27.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeCollection.cs",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\EmployeeCollection.cs",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\EmployeeCollection.cs",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\EmployeeCollection.cs",
+              "RelativeToolTip": "ooap lab 8 1\\EmployeeCollection.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:58:22.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Program.cs",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\Program.cs",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Program.cs",
+              "RelativeToolTip": "ooap lab 8 1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:33:06.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.Designer.cs",
+              "RelativeToolTip": "ooap lab 8 1\\Form1.Designer.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:32:58.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.resx",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\Form1.resx",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.resx",
+              "RelativeToolTip": "ooap lab 8 1\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-02T20:33:04.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.cs",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\Form1.cs",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.cs",
+              "RelativeToolTip": "ooap lab 8 1\\Form1.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:32:45.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.cs",
+              "RelativeDocumentMoniker": "ooap lab 8 1\\Form1.cs",
+              "ToolTip": "C:\\Users\\111\\source\\repos\\ooap lab 8 1\\ooap lab 8 1\\Form1.cs [Design]",
+              "RelativeToolTip": "ooap lab 8 1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:24:18.804Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
